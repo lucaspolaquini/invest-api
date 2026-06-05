@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+investpy
+pandas
+matplotlib
+setuptools
+investimentpylucas
